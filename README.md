@@ -1,39 +1,60 @@
-# Retail Sales & Profitability Analysis
+# 📊 Retail Sales & Profitability Analysis
 
-## Project objective
-Analyze a sample retail company's 2025 order data to understand revenue, profit, product/category performance, regional performance, and discount patterns.
+An end-to-end Data Analytics portfolio project focused on analyzing retail sales performance, revenue trends, and profitability using Excel and MySQL.
 
-## Tools
-- Excel: inspect data, check data types, create PivotTables, and build quick summaries.
-- MySQL: answer business questions with aggregation, grouping, sorting, and CASE expressions.
-- Power BI: build an interactive dashboard from the cleaned CSV or imported SQL table.
+## 🎯 Project Objective
 
-## Files
-- `retail_sales_data.csv` — 500 synthetic order records.
-- `analysis_queries.sql` — eight ready-to-run SQL analyses.
-- `power_bi_dashboard_guide.md` — dashboard layout, measures, and visuals.
-- `project_explanation.md` — concise project walkthrough and interview talking points.
+Analyze 500 synthetic retail orders from 2025 to understand revenue, profit, product performance, regional sales, customer segments, and discount patterns.
 
-## Dataset fields
-Order_ID, Order_Date, Region, City, Customer_Segment, Product_Name, Category, Sub_Category, Quantity, Unit_Price, Discount, Sales, Estimated_Cost, Profit, Payment_Method.
+## 🛠️ Tools & Technologies
 
-**Important:** This is synthetic practice data, not real company data. `Estimated_Cost` and `Profit` are simulated for learning purposes.
+- **Microsoft Excel:** Data inspection, analysis, KPI reporting, and dashboard visualization.
+- **MySQL:** Data querying and business analysis.
+- **SQL:** Aggregations, GROUP BY, CASE statements, and sorting.
+- **Power BI:** Dashboard development guide and planned implementation.
 
-## How to complete the project
-1. Open the CSV in Excel. Check missing values, duplicates, date/number formats, and unusual values.
-2. Create a MySQL database, import the CSV into a table named `retail_sales`, and run `analysis_queries.sql`.
-3. Import the CSV or SQL table into Power BI.
-4. Build the report using the guide in `power_bi_dashboard_guide.md`.
-5. Write 3–5 observations based on your own dashboard and SQL results. Do not copy sample observations without checking them.
+## 📈 Dashboard Preview
 
-## Dataset validation snapshot
-- Rows: 500
-- Orders: 500
-- Revenue in sample data: ₹2,444,904.80
-- Profit in sample data: ₹320,616.18
-- Highest-revenue region in this generated dataset: North
-- Highest-revenue category in this generated dataset: Furniture
-- Highest-revenue product in this generated dataset: Office Chair
-- Highest-revenue month number: 2
+![Retail Sales Dashboard](<Screenshot 2026-12-10 223100.png>)
 
-These are results from this practice dataset only; they are not industry benchmarks.
+## 📂 Project Files
+
+| File | Description |
+|---|---|
+| retail_sales_data.csv | Dataset containing 500 retail orders |
+| analysis_queries.sql | 8 SQL business analysis queries |
+| Retail_Sales_Ready_Made_Dashboard.xlsx | Excel dashboard |
+| project_explanation.md | Project documentation |
+| power_bi_dashboard_guide.md | Power BI dashboard guide |
+
+## 📊 Key Business Findings
+
+- **Total Revenue:** ₹24,44,904.80
+- **Total Profit:** ₹3,20,616.18
+- **Total Orders:** 500
+- **Top Revenue Region:** North
+- **Top Revenue Category:** Furniture
+- **Top Revenue Product:** Office Chair
+- **Highest Revenue Month:** February
+
+## 📋 Dataset Information
+
+The dataset contains 15 columns, including:
+
+Order ID, Order Date, Region, City, Customer Segment, Product Name, Category, Sub-Category, Quantity, Unit Price, Discount, Sales, Estimated Cost, Profit, and Payment Method.
+
+**Note:** This is a synthetic dataset created for educational and portfolio purposes. Cost and profit figures are simulated.
+
+## 💡 Skills Demonstrated
+
+- Data Analysis
+- SQL Querying
+- Excel Dashboard Development
+- KPI Reporting
+- Data Visualization
+- Business Problem Solving
+- Analytical Thinking
+
+---
+
+**Created by: Vedika Jadhav**
