@@ -1,6 +1,6 @@
 # 📊 Retail Sales & Profitability Analysis
 
-An end-to-end Data Analytics portfolio project focused on analyzing retail sales performance, revenue trends, and profitability using Excel and MySQL.
+An end-to-end Data Analytics portfolio project focused on analyzing retail sales performance, revenue trends, and profitability using Microsoft Excel and MySQL.
 
 ## 🎯 Project Objective
 
@@ -11,21 +11,21 @@ Analyze 500 synthetic retail orders from 2025 to understand revenue, profit, pro
 - **Microsoft Excel:** Data inspection, analysis, KPI reporting, and dashboard visualization.
 - **MySQL:** Data querying and business analysis.
 - **SQL:** Aggregations, GROUP BY, CASE statements, and sorting.
-- **Power BI:** Dashboard development guide and planned implementation.
+- **Power BI:** Planned dashboard implementation.
 
 ## 📈 Dashboard Preview
 
-![Retail Sales Dashboard](<Screenshot 2026-12-10 223100.png>)
+![Retail Sales Dashboard](Screenshot%202026-12-10%20223100.png)
 
 ## 📂 Project Files
 
 | File | Description |
 |---|---|
-| retail_sales_data.csv | Dataset containing 500 retail orders |
-| analysis_queries.sql | 8 SQL business analysis queries |
-| Retail_Sales_Ready_Made_Dashboard.xlsx | Excel dashboard |
-| project_explanation.md | Project documentation |
-| power_bi_dashboard_guide.md | Power BI dashboard guide |
+| `retail_sales_data.csv` | Dataset containing 500 retail orders |
+| `analysis_queries.sql` | 8 SQL business analysis queries |
+| `Retail_Sales_Dashboard.xlsx` | Excel dashboard |
+| `project_explanation.md` | Project documentation |
+| `power_bi_dashboard_guide.md` | Power BI dashboard development guide |
 
 ## 📊 Key Business Findings
 
